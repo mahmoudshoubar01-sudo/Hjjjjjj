@@ -1,0 +1,6 @@
+{
+  "name": "Virtual 17",
+  "description": "Multi-profile virtual Android 17 workspace with real CameraX, WebView, Room SQLite, DataStore, AVF hardware diagnostics, and remote cloud VM stream bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
